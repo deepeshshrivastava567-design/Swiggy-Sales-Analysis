@@ -1,13 +1,7 @@
-# Swiggy-Sales-Analysis
-Interactive Excel dashboard analysing 197K+ Swiggy food order records (Jan–Aug 2025) using Pivot Tables, charts and slicers.
 # Swiggy Sales Analysis | Excel Dashboard
 
 ## Overview
 An interactive Excel dashboard analysing 197,430 Swiggy food order records from January to August 2025, covering 28 states and 993 restaurant names.
-
-## Files
-- Swiggy_Raw_Data_Excel.xlsx: raw dataset
-- Swiggy_Raw_Data_Analysis_File.xlsx: prepared data, calculations and dashboard
 
 ## Key Metrics
 - Total Sales: ₹53.01M
